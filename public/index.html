@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Socket.IO Chat</title>
+</head>
+<body>
+
+    <div id="joinScreen">
+
+        <h2>Join Chat</h2>
+
+        <input
+            type="text"
+            id="usernameInput"
+            placeholder="Enter username"
+        >
+
+        <button id="joinBtn">
+            Join Chat
+        </button>
+
+    </div>
+
+
+    <div id="chatScreen" style="display:none;">
+
+        <h2>Chat Room</h2>
+
+        <h3>Online Users</h3>
+
+        <ul id="onlineUsers"></ul>
+
+        <hr>
+
+        <div id="messages"></div>
+
+        <hr>
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Type message"
+        >
+
+        <button id="sendBtn">
+            Send
+        </button>
+
+    </div>
+
+</body>
+</html>
